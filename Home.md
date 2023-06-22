@@ -4,4 +4,4 @@
 
 あなたの名前を入力して、診断するボタンを押してください
 
-[kotira]Results
+[kotira](Results)
